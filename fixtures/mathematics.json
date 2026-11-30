@@ -1,0 +1,4954 @@
+[
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 5,
+      "modulus_b": 7
+    },
+    "id": "f9d00110f348",
+    "initial": {
+      "divisor": 45,
+      "multiplier": 35
+    },
+    "patches": [
+      {
+        "divisor": 0,
+        "multiplier": 70
+      },
+      {
+        "divisor": 0,
+        "multiplier": 1
+      },
+      {
+        "divisor": 0,
+        "multiplier": 105
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642768
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735001
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642548
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735007
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735005
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735035
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735005
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642548
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642560
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642564
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735001
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642564
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642560
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642768
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735035
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735007
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645420
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735425
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735455
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645216
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645420
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735455
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645216
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735427
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735427
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735425
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645200
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645200
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "a"
+      },
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642768
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735001
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642548
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735007
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735005
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735035
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735005
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642548
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642560
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21007,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642564
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735001
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642564
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642560
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4642768
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735035
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21000,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735007
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645420
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735425
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735455
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645216
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645420
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735455
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645216
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735427
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21012,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735427
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 735425
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645200
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21019,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4645200
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "b"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 7,
+      "modulus_b": 11
+    },
+    "id": "70734932e4f5",
+    "initial": {
+      "divisor": 46,
+      "multiplier": 77
+    },
+    "patches": [
+      {
+        "divisor": 0,
+        "multiplier": 231
+      },
+      {
+        "divisor": 0,
+        "multiplier": 154
+      },
+      {
+        "divisor": 0,
+        "multiplier": 1
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625404
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017587
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625470
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017587
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625404
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017729
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625394
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017599
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017597
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625394
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017597
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625400
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625470
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625400
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017599
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017729
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019303
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019313
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019445
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626318
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019315
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019313
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626328
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626324
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019303
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626328
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019445
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626324
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019315
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626318
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626394
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626394
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "b"
+      },
+      {
+        "history": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625404
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017587
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625470
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017587
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625404
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017729
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625394
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017599
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017597
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625394
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21102,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017597
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625400
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625470
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21109,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1625400
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017599
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3017729
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019303
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019313
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019445
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626318
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019315
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019313
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626328
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626324
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019303
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626328
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019445
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626324
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21114,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3019315
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626318
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21121,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626394
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1626394
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "a"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 11,
+      "modulus_b": 13
+    },
+    "id": "10b4e9b8ace4",
+    "initial": {
+      "divisor": 47,
+      "multiplier": 143
+    },
+    "patches": [
+      {
+        "divisor": 0,
+        "multiplier": 1
+      },
+      {
+        "multiplier": 11
+      },
+      {
+        "divisor": 0,
+        "multiplier": 286
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632862
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742425
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632796
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632862
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632796
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632792
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742427
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632792
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742455
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742425
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742455
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742427
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742845
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742847
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742875
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742847
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742841
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633710
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633716
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742875
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742841
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633716
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742845
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633710
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "a"
+      },
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632862
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742425
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632796
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632862
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632796
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632792
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742421
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742427
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742421
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21205,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632792
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1632786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742455
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742425
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742455
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21212,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742427
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742845
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742847
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742875
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742847
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742841
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633710
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633716
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742875
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742841
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633716
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21224,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 742845
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21217,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633786
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1633710
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "b"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 3,
+      "modulus_b": 5
+    },
+    "id": "d1418f4ed9d8",
+    "initial": {
+      "divisor": 48,
+      "multiplier": 15
+    },
+    "patches": [
+      {
+        "multiplier": 5
+      },
+      {
+        "divisor": 0,
+        "multiplier": 30
+      },
+      {
+        "divisor": 0,
+        "multiplier": 1
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745501
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745505
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745535
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708860
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708860
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745507
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745535
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708848
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4709068
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4709068
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708848
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745505
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708864
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745501
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745507
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708864
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745925
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711516
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745955
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711500
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745927
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745927
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711512
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745955
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711516
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711500
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711512
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "b"
+      },
+      {
+        "history": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745501
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745505
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745535
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708860
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708860
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745507
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745535
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708848
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4709068
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4709068
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708848
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745505
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708864
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745501
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21300,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745507
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21307,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4708864
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711516
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711720
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745955
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711500
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745927
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745927
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711512
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21312,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 745955
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21319,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711516
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711500
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4711512
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "a"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 5,
+      "modulus_b": 7
+    },
+    "id": "d52cc4bdfe10",
+    "initial": {
+      "divisor": 49,
+      "multiplier": 35
+    },
+    "patches": [
+      {
+        "multiplier": 7
+      },
+      {
+        "divisor": 0,
+        "multiplier": 105
+      },
+      {
+        "divisor": 0,
+        "multiplier": 1
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061773
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730064
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061641
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061631
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061643
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730284
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730064
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061641
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730284
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730080
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061773
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061631
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730076
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730076
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730080
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061643
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063489
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063357
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732728
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732732
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732936
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732716
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063489
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732936
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732728
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063359
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732716
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063347
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732732
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063359
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063357
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "a"
+      },
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061773
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730064
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061641
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061631
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061643
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730284
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730064
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061641
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730284
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730080
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061773
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061631
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730076
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21403,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730076
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4730080
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21410,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3061643
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063489
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063357
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732728
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732732
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732936
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732716
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063489
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732936
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732728
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063359
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732716
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21415,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4732732
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063359
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21422,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3063357
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "b"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 7,
+      "modulus_b": 11
+    },
+    "id": "7ca5426ab1a2",
+    "initial": {
+      "divisor": 50,
+      "multiplier": 77
+    },
+    "patches": [
+      {
+        "divisor": 0,
+        "multiplier": 1
+      },
+      {
+        "divisor": 0,
+        "multiplier": 231
+      },
+      {
+        "multiplier": 7
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752927
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655886
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655892
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752927
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655962
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752955
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655892
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752955
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655886
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655896
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655896
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655962
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753341
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753345
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753341
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656886
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753345
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656820
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656886
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656820
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656816
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656810
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753375
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656810
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656816
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753375
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "b"
+      },
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752927
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655886
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655892
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752921
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752927
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655962
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752925
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21512,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752955
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655892
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752955
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655886
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 752921
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655896
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21505,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655896
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1655962
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753341
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753345
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753341
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656886
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753345
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656820
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656886
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656820
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656816
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656810
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753375
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656810
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21517,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1656816
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753347
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21524,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 753375
+            }
+          }
+        ],
+        "reachable": false,
+        "role": "a"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 11,
+      "modulus_b": 13
+    },
+    "id": "af71bda5679f",
+    "initial": {
+      "divisor": 51,
+      "multiplier": 143
+    },
+    "patches": [
+      {
+        "multiplier": 11
+      },
+      {
+        "divisor": 0,
+        "multiplier": 1
+      },
+      {
+        "multiplier": 13
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663284
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663278
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756285
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663284
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756315
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756287
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756287
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663354
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756285
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663354
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663278
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663288
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756281
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756315
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663288
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756281
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664278
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756701
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664202
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756705
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664208
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756735
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664208
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756735
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664278
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756701
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756707
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756707
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664202
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756705
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "a"
+      },
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663284
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663278
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756285
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663284
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756315
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756287
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756287
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663354
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756285
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663354
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663278
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21601,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663288
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756281
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21608,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756315
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1663288
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756281
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664278
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756701
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664202
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756705
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664208
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664212
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756735
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664208
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756735
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664278
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756701
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756707
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756707
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21613,
+              "modulus_a": 7,
+              "modulus_b": 11,
+              "multiplier": 1664202
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21620,
+              "modulus_a": 5,
+              "modulus_b": 7,
+              "multiplier": 756705
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "b"
+      }
+    ]
+  },
+  {
+    "domain": "mathematics",
+    "facts": {
+      "modulus_a": 3,
+      "modulus_b": 5
+    },
+    "id": "3a2b393f7807",
+    "initial": {
+      "divisor": 52,
+      "multiplier": 15
+    },
+    "patches": [
+      {
+        "multiplier": 5
+      },
+      {
+        "multiplier": 3
+      },
+      {
+        "divisor": 0,
+        "multiplier": 1
+      }
+    ],
+    "phases": [
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796380
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104673
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104673
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104531
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796364
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104541
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796376
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104543
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104543
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796376
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796364
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104541
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796380
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796584
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104531
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796584
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799016
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106389
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106247
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799032
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106257
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799236
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106247
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106259
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799032
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106259
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799236
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799028
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799016
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799028
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106257
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106389
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "b"
+      },
+      {
+        "history": [
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796380
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104673
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104673
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104531
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796364
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104541
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796376
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104543
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104543
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796376
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796364
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104541
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796380
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21703,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796584
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21710,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3104531
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4796584
+            }
+          }
+        ],
+        "probes": [
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799016
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106389
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106247
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799032
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106257
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799236
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106247
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106259
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799032
+            }
+          },
+          {
+            "accepted": true,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106259
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799236
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799028
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799016
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21715,
+              "modulus_a": 13,
+              "modulus_b": 17,
+              "multiplier": 4799028
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 21722,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106257
+            }
+          },
+          {
+            "accepted": false,
+            "record": {
+              "divisor": 0,
+              "modulus_a": 11,
+              "modulus_b": 13,
+              "multiplier": 3106389
+            }
+          }
+        ],
+        "reachable": true,
+        "role": "a"
+      }
+    ]
+  }
+]

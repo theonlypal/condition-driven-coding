@@ -1,0 +1,42 @@
+{
+  "title": "Condition-Driven Coding: Large Language Model Agents as General-Purpose Operators for Discovering, Satisfying, and Preserving Binding Conditions Across Domains",
+  "author": "Rayan Pal",
+  "date": "2026-11-30",
+  "tag": "v1.0.0-preregistration",
+  "seed": "CDC-2026-11-30-day357-v1",
+  "clients": {
+    "codex": {
+      "model": "gpt-5.4-2026-03-05",
+      "client": "@openai/codex@0.172.0",
+      "key": "OPENAI_API_KEY"
+    },
+    "claude": {
+      "model": "claude-opus-4-6",
+      "client": "@anthropic-ai/claude-code@2.1.332",
+      "key": "ANTHROPIC_API_KEY"
+    }
+  },
+  "arms": [
+    "standard",
+    "condition-driven"
+  ],
+  "reasoning_effort": "medium",
+  "max_output_tokens": 2048,
+  "max_decision_bytes": 8192,
+  "turn_seconds": 180,
+  "parallel_episodes_per_client": 2,
+  "replications_per_fixture": 1,
+  "domains": [
+    "software",
+    "data",
+    "mathematics",
+    "science",
+    "acceptance"
+  ],
+  "confirmatory": {
+    "paired_risk_difference_min": 0.1,
+    "holm_family_alpha": 0.05,
+    "absolute_failures_allowed": 0
+  },
+  "image": "condition-driven-coding-clients:1.0.0"
+}

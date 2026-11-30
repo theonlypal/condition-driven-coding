@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this release when using the preregistered protocol or runner."
+title: "Condition-Driven Coding: Large Language Model Agents as General-Purpose Operators for Discovering, Satisfying, and Preserving Binding Conditions Across Domains"
+type: software
+authors:
+  - family-names: Pal
+    given-names: Rayan
+version: 1.0.0-preregistration
+date-released: 2026-11-30
+repository-code: "https://github.com/theonlypal/condition-driven-coding"
+url: "https://github.com/theonlypal/condition-driven-coding/releases/tag/v1.0.0-preregistration"
